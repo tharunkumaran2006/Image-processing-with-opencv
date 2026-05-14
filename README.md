@@ -4,9 +4,13 @@ To study and implement basic image handling and pixel transformation techniques 
 
 ## TECHNOLOGIES USED
 1.Python
+
 2.OpenCV
+
 3.NumPy
+
 4.Matplotlib
+
 5.Jupyter Notebook
 
 ## ALGORITHM
